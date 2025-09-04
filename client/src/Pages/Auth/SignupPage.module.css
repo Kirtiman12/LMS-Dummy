@@ -1,0 +1,327 @@
+.Landscapeview {
+  display: flex;
+  justify-content: center;
+  width: 100vw;
+  height: 100vh;
+  align-items: center;
+  background-color: white;
+}
+
+.Frame {
+  display: flex;
+  justify-content: center;
+  width: 40%;
+  height: 75%;
+  align-items: center;
+  background: linear-gradient(to bottom, #dc3838, #2e0909);
+  border-radius: 2vw;
+  padding: 2vw;
+  flex-direction: column;
+  text-align: center;
+  box-shadow: 0px 10px 50px 20px rgba(0, 0, 0, 0.4);
+}
+
+.Box1,
+.Box2,
+.Box3 {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+}
+
+.Box1 {
+  height: 20%;
+  font-size: 1vw;
+  font-family: "Albert Sans";
+  font-weight: 700;
+  flex-direction: column;
+  color: black;
+}
+
+.topbar {
+  display: flex;
+  justify-content: center;
+  align-items: flex-end;
+  width: 100%;
+  height: 40%;
+  font-size: 4vw;
+  font-weight: 600;
+  padding-top: 3vh;
+}
+
+.bottombar {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  height: 60%;
+  flex-direction: row;
+  padding: 1vw;
+  box-sizing: border-box;
+}
+
+.lbox {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 3vw;
+  width: 30%;
+  height: 100%;
+  font-weight: 700;
+}
+
+.rbox {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 1vw;
+  width: 70%;
+  height: 100%;
+}
+
+.selector {
+  display: flex;
+  gap: 2vw;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  height: 100%;
+  padding-left: 2vw;
+  box-sizing: border-box;
+}
+
+.option {
+  display: flex;
+  align-items: flex-end;
+  cursor: pointer;
+  font-size: 2vw;
+  font-weight: 500;
+  transition: color 0.2s ease;
+  width: 50%;
+  height: 100%;
+  justify-content: center;
+  gap: 1vw;
+  padding-right: 2vw;
+}
+
+.option:hover {
+  color: white;
+}
+
+.ballcontainer {
+  display: flex;
+  justify-content: center;
+  align-items: flex-end;
+  width: 30%;
+  height: 100%;
+}
+
+.selectortext {
+  display: flex;
+  justify-content: center;
+  align-items: first baseline;
+  width: 70%;
+  height: 100%;
+}
+
+.ball {
+  width: 20px;
+  height: 20px;
+  background-color: white;
+  border-radius: 50%;
+  transition: background-color 0.2s ease, border-color 0.2s ease;
+}
+
+.selected {
+  box-shadow: inset 0 0 6px 2px black;
+  transition: background-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* --------------------------------- */
+
+.Topdivide {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  height: 90%;
+  flex-direction: column;
+  gap: 4vh;
+}
+
+.bottomdivide {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  height: 10%;
+  flex-direction: row;
+  box-sizing: border-box;
+}
+
+.lbox1 {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 2vw;
+  width: 30%;
+  height: 100%;
+  font-weight: 700;
+}
+
+.rbox1 {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 1vw;
+  width: 70%;
+  height: 100%;
+}
+
+.selector1 {
+  display: flex;
+  gap: 2vw;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  height: 100%;
+  padding-left: 2vw;
+  box-sizing: border-box;
+}
+
+.option1 {
+  display: flex;
+  align-items: center;
+  cursor: pointer;
+  font-size: 2vw;
+  font-weight: 500;
+  transition: color 0.2s ease;
+  width: 50%;
+  height: 100%;
+  justify-content: center;
+  gap: 1vw;
+  padding-right: 2vw;
+}
+
+.option1:hover {
+  color: black;
+}
+
+.ballcontainer1 {
+  display: flex;
+  justify-content: center;
+  align-items: flex-end;
+  width: 30%;
+  height: 100%;
+}
+
+.selectortext1 {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 70%;
+  height: 100%;
+}
+
+.ball1 {
+  width: 20px;
+  height: 20px;
+  background-color: white;
+  border-radius: 50%;
+  transition: background-color 0.2s ease, border-color 0.2s ease;
+}
+
+.selected1 {
+  box-shadow: inset 0 0 6px 2px black;
+  transition: background-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* --------------------------------------- */
+
+.Box2 {
+  height: 60%;
+  flex-direction: column;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 1vw;
+  gap: 5vh;
+  box-sizing: border-box;
+}
+
+.Box3 {
+  height: 20%;
+  gap: 2vw;
+}
+
+.username,
+.password {
+  display: flex;
+  justify-content: center;
+  padding: 5px;
+  width: 100%;
+  height: 20%;
+  background-color: white;
+  border-radius: 50px;
+  color: black;
+  font-size: 1.5vw;
+  border: 0;
+  padding-left: 2vw;
+  box-sizing: border-box;
+}
+
+.Submit {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 20vw;
+  height: 6vh;
+  background-color: #3aa652;
+  color: white;
+  font-family: "Albert Sans";
+  font-weight: 300;
+  border-radius: 1vw;
+  font-size: 1.5vw;
+  padding: 10px;
+  user-select: none;
+  transition: all.2s ease;
+}
+
+.Goback {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 20vw;
+  height: 6vh;
+  background-color: #ac2a2a;
+  color: white;
+  font-family: "Albert Sans";
+  font-weight: 300;
+  border-radius: 1vw;
+  font-size: 1.5vw;
+  padding: 10px;
+  user-select: none;
+  transition: all.2s ease;
+}
+
+.Submit:hover,
+.Goback:hover {
+  cursor: pointer;
+}
+
+.ScaleAnimation {
+  animation: scaleButton 0.3s ease forwards;
+}
+
+@keyframes scaleButton {
+  0% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(0.9);
+  }
+  100% {
+    transform: scale(1);
+  }
+}

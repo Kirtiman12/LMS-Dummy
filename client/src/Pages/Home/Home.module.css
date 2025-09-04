@@ -1,0 +1,87 @@
+.View2 {
+  /* background-color: #1e1e1e; */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100vw;
+  height: 100vh;
+}
+
+.View {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100vw;
+  height: 100vh;
+  font-family: "Albert Sans";
+  flex-direction: column;
+  background: radial-gradient(
+    circle,
+    rgba(6, 6, 6, 1) 0%,
+    rgba(24, 24, 24, 1) 100%
+  );
+  /* 'radial-gradient': 'radial-gradient(circle at center, #000000, #111111 20%, #1A1A1A 40%, #222222 60%, #181818 100%)', */
+}
+
+.Box1,
+.Box3 {
+  display: flex;
+  width: 100%;
+  height: 40%;
+  justify-content: center;
+  align-items: center;
+  font-weight: 800;
+  font-size: 10vw;
+  color: black;
+}
+
+.Box3 {
+  font-weight: 100;
+  font-size: 3vw;
+  align-items: flex-end;
+  padding: 1vw;
+  box-sizing: border-box;
+}
+
+.Box2 {
+  display: flex;
+  width: 100%;
+  height: 20%;
+  justify-content: center;
+  align-items: center;
+  font-weight: 500;
+}
+
+.button {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-weight: 400;
+  height: 50%;
+  width: 25%;
+  background: linear-gradient(to right, #4bdf6b, #122d17);
+  border-radius: 5vw;
+  font-size: 3.5vw;
+  transition: transform 0.4s ease, background-color 0.3s ease;
+}
+
+.button:hover {
+  background-color: #3cb760;
+  cursor: pointer;
+}
+
+.animate {
+  animation: scaleClick 0.5s ease-in-out forwards;
+}
+
+@keyframes scaleClick {
+  0% {
+    transform: scale(1); /* Normal size */
+  }
+  50% {
+    transform: scale(0.9); /* Scale down */
+  }
+  100% {
+    transform: scale(1); /* Scale back to normal */
+  }
+}
